@@ -1,2 +1,9 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿internal class Program
+{
+    private static void Main(string[] args)
+    {
+        string szöveg = "Új szöveges vátozó";
+        Console.WriteLine(szöveg);
+        Console.WriteLine("Hello, World!");
+    }
+}
